@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">应用启动发Intent</string>
+    <string name="acc_desc">监听指定应用进入前台时，自动发送自定义 Intent 启动代理</string>
+</resources>
