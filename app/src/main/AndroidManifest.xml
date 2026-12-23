@@ -3,9 +3,12 @@
 
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
     <queries>
         <package android:name="com.fclash.app" />
+        <package android:name="com.twitter.android" />
+        <package android:name="com.openai.chatgpt" />
     </queries>
 
     <application
